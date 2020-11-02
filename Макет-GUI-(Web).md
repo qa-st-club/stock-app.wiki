@@ -10,3 +10,4 @@
 ![](https://user-images.githubusercontent.com/73694406/97864820-45108d80-1d1a-11eb-83c3-7c8536471637.png)
 ![](https://user-images.githubusercontent.com/73694406/97864829-46da5100-1d1a-11eb-9db0-3a60f223c281.png)
 ![](https://user-images.githubusercontent.com/73694406/97864837-48a41480-1d1a-11eb-962d-4a1ffa819c13.png)
+### [Ссылка на макет](https://balsamiq.cloud/sqc6x0g/poq6a8i/r2278)
